@@ -1,0 +1,28 @@
+h1{
+    text-align: center;
+}
+.addtask{
+    width: 400px;
+    margin: 30px auto;
+    margin-top: 80px;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.addtask input,
+.addtask select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.addtask button{
+    margin-left: 100px;   
+    height: 5vh;
+    width: 10vw;
+    font-size: x-large;
+    background-color: #ccc;
+}

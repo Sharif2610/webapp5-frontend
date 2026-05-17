@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.app{
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  grid-template-areas: 
+  "heading heading"
+  "sidebar mainpage"
+  "footer footer";
+}
+.app header{
+  height: 10vh;
+  background-color: #2563eb;
+  grid-area: heading;
+  text-align: center;
+  font-size: xx-large;
+}
+.app aside ul{
+  list-style-type: none;
+  margin-left: 15px;
+  margin-top: 15px;
+}
+.app aside ul li{
+  font-size: xx-large;
+  margin-top: 70px;
+  background-color: rgb(222, 243, 230);
+}
+.app aside{
+  background-color:#1e293b;
+  cursor: pointer;
+  color: white;
+  width: 9vw;
+}
+.app aside a:hover{
+  background-color: #a7dd28;
+  transform: translateX(5px);
+}
+.app main{
+  grid-area: mainpage;
+  height: 78vh;
+  margin-left: 53px;
+}
+.app footer{
+  grid-area: footer;
+  background-color:  #111827;
+  height: 10vh;
+  text-align: center;
+  font-size: xx-large;
+  color: white;
+}

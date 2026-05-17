@@ -1,0 +1,8 @@
+.taskcomponent{
+    border: 1px solid black;
+    width: 24vw;
+    margin-top: 5px;
+    margin-left: 5px;
+    font-size: x-large;
+    float: left;
+}

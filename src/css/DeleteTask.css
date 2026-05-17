@@ -1,0 +1,46 @@
+.deletetask{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.deletetask input{
+    height: 3vh;
+    width: 10vw;
+    background-color: #f2f2f2;
+    font-size: xx-large;
+    border-radius: 5px;
+}
+.deletetask button{
+    height: 4vh;
+    width: 13vw;
+    font-size: xx-large;
+    background-color: bisque;
+    border-radius: 5px;
+}
+.deleteform{
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    height: 50vh;
+    width: 35vw;
+    text-align: left;
+    margin-left: 10px;
+}
+.deleteform label{
+    margin-top: 20px;
+    font-size: xx-large;
+}
+.deleteform label input{
+    height: 4vh;
+    width: 24vw;
+    margin-left: 30px;
+}
+.deleteform label button{
+    height: 4vh;
+    margin-top: 0px;
+    margin-left: 170px;
+    font-size: xx-large;
+}
